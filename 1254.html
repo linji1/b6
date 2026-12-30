@@ -55,11 +55,7 @@
 <meta name="renderer" content="webkit">
 <title>2026~2027学年度第一学期期末质量监测时间安排表 | 老林笔记</title>
 <meta name="keywords" content="" />
-<meta name="description" content="
-
-年级1月18日 (星期一)上午上午下午下午三年级语文英语综合数学8: 00-9: 3010:00-11:003:00-3:504:20-5:20四年级语文英语综合数学8:00-9:3010:00-11:003:00-3:504:20-5:40五年级语文英语综合数学8:00-9:3010:00-11:003:00-3:504:20-5:40六年级语文英语综合数学8:00-9:3010:00-11:003:00-3:504:20-5:40
-
-说明：综合科为《道德与法治》《科学》学科合卷。" />
+<meta name="description" content="年级1月18日 (星期一)上午上午下午下午三年级语文英语综合数学8: 00-9: 3010:00-11:003:00-3:504:20-5:20四年级语文英语综合数学8:00-9:3010:00-11:003:00-3:504:20-5:40五年级语文英语综合数学8:00-9:3010:00-11:003:00-3:504:20-5:40六年级语文英语综合数学8:00-9:3010:00-11:003:00-3:504:20-5:40说明：综合科为《道德与法治》《科学》学科合卷。" />
 <link href="/assets/qblog/style.css" rel="stylesheet" type="text/css" />
 <link href="/assets/js/highlightjs/dark.css" rel="stylesheet" type="text/css" />
 <script type="text/javascript" language="javascript" src="/assets/js/jquery.min.js"></script>
@@ -205,24 +201,7 @@ $(document).ready(function() {
     </div>
 </div>
 <!-- 搜索框结束 -->
-<div class="dropdown">
-<span class="dropbtn" onclick="openDropdown()"><i style="color: #888;font-size: 20px;position: absolute;right: 20px;top: 16px;z-index: 9999;height: 50px;font-weight: 300;cursor: pointer;" class="fa fa-user"></i></span>
-<div class="dialog-Dropdown-plane">
-    <div class="dialog-Dropdown-mask" onclick="closeDropdown()"></div>
-  <div class="dropdown-content">
-    <a href="https://linji.cn/index.php?act=add"><i style="font-size: 20px;padding-right: 5px;" class="fa fa-edit"></i> 发布文章</a>
-    <a href="/comment.html"><i style="font-size: 20px;padding-right: 5px;" class="fa fa-comment"></i> 文章评论</a>
-   <a href="/b0/561.html"><i style="font-size:20px;padding-right: 5px;" class="fa">&#xf073</i> 个人信息</a>
-   <a href="/b0/759.html"><i style="font-size:20px;padding-right: 5px;" class="fa">&#xf073</i> 肖乐档案</a>
-      <a href="/b0/914.html"><i style="font-size:20px;padding-right: 5px;" class="fa">&#xf073</i> 漫露档案</a>
-      <a href="/b0/1231.html"><i style="font-size:20px;padding-right: 5px;" class="fa">&#xf073</i> 林琳档案</a>
-      <a href="https://jz.linji.cn"><i style="font-size:20px;padding-right: 5px;" class="fa">&#xf157</i> 资金明细</a>
-    <a href="https://linji.cn/index.php?act=set"><i style="font-size: 20px;padding-right: 5px;" class="fa fa-cog"></i> 全局设置</a>
-    <a href="https://linji.cn/index.php?act=wid"><i style="font-size: 20px;padding-right: 5px;" class="fa fa-wrench"></i> 边栏设置</a>
-    <a href="https://linji.cn/index.php?act=logout"><i style="font-size: 20px;padding-right: 5px;" class="fa fa-power-off"></i> 退出登录</a>
-</div>
-</div>
-</div><div class="navbar-wrap">
+<div id="menu_toggle1" onclick="openLogin1()"><i style="color: #888;font-size: 20px;position: absolute;right: 20px;top: 16px;z-index: 9999;height: 50px;font-weight: 300;cursor: pointer;" class="fa fa-user"></i></div><div class="navbar-wrap">
   <div class="box-m">
     <div class="logo">
       <h2 id="title"><a href="/">老林笔记</a></h2>   
@@ -234,7 +213,7 @@ $(document).ready(function() {
 <li><a href="https://p.linji.cn" target="_blank">导航</a></li>
 <li><a href="https://linji.cn/file/" target="_blank">网盘</a></li>
 <li><a href="https://jz.linji.cn/" target="_blank">记帐</a></li>
-<li><a href="http://m.linji.cn/" target="_blank">朋友圈</a></li><li><a href="/index.php?act=add">发布</a></li><li><a href="/index.php?act=set">设置</a></li><li><a href="/index.php?act=wid">边栏</a></li><li><a href="/index.php?act=logout">退出</a></li>      </ul>   
+<li><a href="http://m.linji.cn/" target="_blank">朋友圈</a></li><li><a href="javascript:void(0);" onclick="openLogin1()">登录</a></li>      </ul>   
       </div>
 </div>
 <div class="other-wrap collapse">
@@ -647,9 +626,9 @@ document.body.addEventListener('input', POWERMODE);
 <tbody><tr><td rowspan="2">年级</td><td colspan="4">1月18日&nbsp;(星期一)</td></tr><tr><td>上午</td><td>上午</td><td>下午</td><td>下午</td></tr><tr><td rowspan="2">三年级</td><td>语文</td><td>英语</td><td>综合</td><td>数学</td></tr><tr><td>8: 00-9: 30</td><td>10:00-11:00</td><td>3:00-3:50</td><td>4:20-5:20</td></tr><tr><td rowspan="2">四年级</td><td>语文</td><td>英语</td><td>综合</td><td>数学</td></tr><tr><td>8:00-9:30</td><td>10:00-11:00</td><td>3:00-3:50</td><td>4:20-5:40</td></tr><tr><td rowspan="2">五年级</td><td>语文</td><td>英语</td><td>综合</td><td>数学</td></tr><tr><td>8:00-9:30</td><td>10:00-11:00</td><td>3:00-3:50</td><td>4:20-5:40</td></tr><tr><td rowspan="2">六年级</td><td>语文</td><td>英语</td><td>综合</td><td>数学</td></tr><tr><td>8:00-9:30</td><td>10:00-11:00</td><td>3:00-3:50</td><td>4:20-5:40</td></tr></tbody>
 </table></div><b>
 说明：</b>综合科为《道德与法治》《科学》学科合卷；义务教育阶段学校2026年1月23日开始放寒假；高中教育阶段学校2027年1月30日开始放寒假。</div>
-<p class="time clb">相关通知 2026-12-25 15:37:06 通过 网页 <i class="iconfont icon-view"></i> 浏览(198) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
+<p class="time clb">相关通知 2026-12-25 15:37:06 通过 网页 <i class="iconfont icon-view"></i> 浏览(277) <span> <a href="javascript:printme()" target="_self" style="color: #999;"><i class="fa fa-print"></i> 打印</a></span></p>
 <p class="navPost">  
-	<a id="zd-1254" href="javascript:void(0)" onclick="zdlog('1254')">置顶</a>&nbsp;<a href="/index.php?act=edit&id=1254" title="编辑文章">编辑</a>&nbsp;<a href="javascript:void(0)" onclick="dellog('1254','1')">删除</a></p></div></div>  
+	<a href="JavaScript:history.back();">返回</a>&nbsp; <a href="JavaScript:DotRoll('#formpl')">我要评论</a></p></div></div>  
 <!-- 上一篇 下一篇开始 -->
 <div style="overflow: hidden;margin-bottom: 10px;">
 
@@ -764,7 +743,7 @@ document.getElementById("copyrightYear").innerHTML=now.getFullYear();
 </div>
 <script type="text/javascript" async language="javascript" src="/assets/js/layer.js"></script>
 <script type="text/javascript" async language="javascript" src="/assets/js/ajax.js"></script>
-<script type="text/javascript" async language="javascript" src="/assets/js/admin.js"></script>
+
 <!--手机端底部导航开始-->
 <div class="layout-footer">
     <div class="bottom_nav">
